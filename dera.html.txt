@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Klorin dalam Kehidupan Sehari-hari</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f4f7fa;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    header{
+        background: linear-gradient(135deg, #00b4d8, #0077b6);
+        color: white;
+        text-align: center;
+        padding: 40px 20px;
+        overflow: hidden;
+    }
+
+    header h1{
+        margin: 0;
+        font-size: 2.5em;
+    }
+
+    /* 🔥 SUBJUDUL BERGERAK */
+    header p{
+        font-size: 1.1em;
+        white-space: nowrap;
+        display: inline-block;
+        animation: jalan 8s linear infinite;
+    }
+
+    @keyframes jalan{
+        0%{
+            transform: translateX(-100%);
+        }
+        100%{
+            transform: translateX(100%);
+        }
+    }
+
+    .container{
+        max-width: 1100px;
+        margin: auto;
+        padding: 30px 20px;
+    }
+
+    .panel{
+        background: white;
+        margin-bottom: 25px;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        border-left: 8px solid #0096c7;
+    }
+
+    .panel h2{
+        color: #0077b6;
+        margin-top: 0;
+    }
+
+    .subjudul{
+        font-weight: bold;
+        color: #023e8a;
+    }
+
+    .reaksi{
+        background: #edf6f9;
+        padding: 12px;
+        border-radius: 8px;
+        text-align: center;
+        font-family: "Courier New", monospace;
+        margin: 15px 0;
+    }
+
+    footer{
+        background: #0077b6;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        overflow: hidden;
+        white-space: nowrap;
+    }
+
+    /* 🔥 FOOTER BERGERAK */
+    footer p{
+        display: inline-block;
+        animation: jalan 10s linear infinite;
+    }
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>INOVASI KLORIN (Cl) UNTUK KEHIDUPAN DAN INDUSTRI, BESAR MANFAATNYA</h1>
+    <p>Pemanfaatan Unsur Halogen Klorin dalam Kehidupan Sehari-hari</p>
+</header>
+
+<div class="container">
+
+    <div class="panel">
+        <h2>1. Sanitasi Air Kolam Renang</h2>
+
+        <p>
+            Klorin digunakan sebagai disinfektan untuk menjaga kualitas air kolam renang.
+            Ketika ditambahkan ke dalam air, klorin akan membentuk asam hipoklorit (HOCl)
+            yang efektif membunuh bakteri, virus, jamur, dan mikroorganisme lain penyebab penyakit.
+        </p>
+
+        <div class="reaksi">
+            Cl₂ + H₂O ⇌ HOCl + HCl
+        </div>
+
+        <p>
+            <span class="subjudul">Fungsi utama:</span>
+            membunuh mikroorganisme patogen.
+        </p>
+    </div>
+
+    <div class="panel">
+        <h2>2. Pembersih dan Pemutih Rumah Tangga</h2>
+        <p>Natrium hipoklorit digunakan sebagai pemutih dan disinfektan.</p>
+
+        <div class="reaksi">
+            HOCl ⇌ H⁺ + OCl⁻
+        </div>
+
+        <p><span class="subjudul">Fungsi utama:</span> membersihkan dan memutihkan.</p>
+    </div>
+
+    <div class="panel">
+        <h2>3. Material Industri: PVC</h2>
+        <p>PVC digunakan dalam pipa, kabel, dan bahan bangunan.</p>
+
+        <div class="reaksi">
+            n(CH₂=CHCl) → (−CH₂−CHCl−)ₙ
+        </div>
+
+        <p><span class="subjudul">Fungsi utama:</span> bahan bangunan tahan lama.</p>
+    </div>
+
+    <div class="panel">
+        <h2>4. Industri Farmasi</h2>
+        <p>
+            Atom klorin terdapat pada beberapa senyawa obat yang meningkatkan stabilitas dan efektivitas obat.
+        </p>
+
+        <p><span class="subjudul">Fungsi utama:</span> meningkatkan stabilitas obat.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Edukasi Kimia • Pemanfaatan Halogen Klorin dalam Kehidupan Sehari-hari.
+By Dera Syuryawan</p>
+</footer>
+
+</body>
+</html>
